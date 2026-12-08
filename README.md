@@ -4,7 +4,7 @@
 
 <a href="https://linkedin.com/in/amith-gowda-m"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:amithgowdasmg@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="[https://drive.google.com/file/d/1Ud2UP9_cDQiQJzudJI_DhhbS-9E8Edfp/view?usp=drive_link](https://drive.google.com/file/d/1jn39vyEpkcubsfqCcSLab5M3CJk6IzWW/view?usp=sharing)"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
+<a href="https://drive.google.com/file/d/1jn39vyEpkcubsfqCcSLab5M3CJk6IzWW/view?usp=sharing"><img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" /></a>
 
 <br/>
 
